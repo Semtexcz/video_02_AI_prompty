@@ -1,0 +1,59 @@
+# AI prompty
+
+Slidev prezentace založená na interním prezentačním templatu.
+
+Použitá verze templatu: `v0.4.0`.
+
+Template je určený pro živý výklad: jeden slide má nést jednu myšlenku a delší vysvětlení patří do speaker notes.
+
+## Použití
+
+```bash
+pnpm install
+pnpm run dev
+```
+
+Výchozí adresa je `http://localhost:3030`. Pokud je port obsazený:
+
+```bash
+pnpm exec slidev --port 4100
+```
+
+Produkční build:
+
+```bash
+pnpm run build
+```
+
+Export:
+
+```bash
+pnpm run export
+```
+
+## Struktura
+
+- `slides.md` - obsah prezentace.
+- `layouts/` - vlastní Slidev layouty.
+- `components/` - sdílené komponenty layoutů.
+- `styles/index.css` - globální barvy, fonty a breadcrumb styl.
+- `snippets/` - volitelné ukázkové soubory pro code slidy.
+- `prompts/` - lokalizované prompty pro tvorbu a úpravy prezentace.
+
+## Připravené prompty
+
+V adresáři `prompts/` jsou znovupoužitelná zadání rozdělená podle jazyka. Například `prompts/cs/presentation_from_article.md` převede článek na prezentaci pro živý výklad.
+
+Před použitím doplň označené vstupy jako publikum, délku, cíl a zdrojový text. Výstup promptu ulož jako `slides.md` a ověř pomocí `pnpm run build`.
+
+## Live lecture pravidla
+
+- Každý slide má jednu funkci: myšlenka, ukázka, demo, cvičení nebo shrnutí.
+- Dlouhé vysvětlení patří do HTML komentářů jako speaker notes.
+- Prompt drž na 4–6 řádcích a karty nejvýše ve 3–4 sloupcích.
+- Pro jednu silnou větu použij `statement`.
+- Pro porovnání dvou promptů, výstupů nebo krátkých textů použij `text-compare`.
+- Delší prompt ke kopírování dej do `text-compare` ve `vertical` módu nebo do samostatného `code` slidu.
+- Pro přechod do prohlížeče nebo terminálu použij `live-demo`.
+
+Vlastní layouty: `hero`, `toc`, `statement`, `one-idea`, `live-demo`, `code`, `pipeline` a `text-compare`.
