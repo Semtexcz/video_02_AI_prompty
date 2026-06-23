@@ -166,9 +166,31 @@ Použij pouze přiložený text.
 Nevymýšlej informace mimo zdroj.
 ```
 
-<template #note>
-Hodí se hlavně pro specifickou dokumentaci, interní materiály a odborná témata. U právních témat výstup vždy ověřuj.
+---
+layout: code
+section: Základ
+current: Interní kontext
+breadcrumb:
+  - "AI bez magie"
+  - Základ
+  - Interní kontext
+title: "Soukromý projekt? Přilož interní kontext"
+---
+
+<template #title>
+Soukromý projekt? Přilož interní kontext.
 </template>
+
+<pre style="font-size: 18px; line-height: 1.28"><code>Interní dokumentace BookVoice:
+- Projekt převádí text knihy na audio.
+- Vstup: kapitola knihy.
+- Výstup: audio soubor + metadata.
+- Nepoužívej externí službu bez souhlasu.
+
+Prompt:
+Použij pouze tuto dokumentaci.
+Navrhni první malý krok implementace.
+Vrať: cíl, funkce, datovou strukturu.</code></pre>
 
 ---
 layout: one-idea
@@ -192,7 +214,7 @@ Pět částí dobrého promptu.
   <div class="operator">+</div>
   <div class="term" v-click>Úkol</div>
   <div class="operator">+</div>
-  <div class="term accent" v-click>Kontext</div>
+  <div class="term accent" style="transform: scale(1.08);" v-click>Kontext</div>
   <div class="operator">+</div>
   <div class="term" v-click>Formát</div>
   <div class="operator">+</div>
@@ -304,7 +326,7 @@ Použij jeden krátký Python příklad.
 </template>
 
 ---
-layout: code
+layout: text-compare
 section: Role
 current: Výsledek
 breadcrumb:
@@ -312,36 +334,57 @@ breadcrumb:
   - Role
   - Výsledek
 title: "Kontext změní výsledek"
+leftTitle: ""
+rightTitle: ""
+leftKicker: "Bez kontextu"
+rightKicker: "S kontextem"
+leftVariant: bad
+rightVariant: good
 ---
 
 <template #title>
 Kontext změní výsledek.
 </template>
 
+<template #left>
+
 ```text
-Jsi trpělivý lektor Pythonu.
-Student zná proměnné, ale nezná seznamy.
-Vysvětli list na příkladu nákupního seznamu.
-Použij jeden krátký Python příklad.
+List je datová struktura,
+která uchovává prvky v pořadí.
+Může obsahovat různé typy hodnot.
 ```
 
+</template>
+
+<template #right>
+
+```text
+Představ si nákupní seznam:
+["mléko", "chleba", "jablka"]
+
+Tohle je list v Pythonu.
+Má položky v určitém pořadí.
+```
+
+</template>
+
 <template #note>
-Samotná role nestačí. Silný prompt je role + úroveň studenta + konkrétní téma.
+První slide ukazuje rozdíl v promptu. Tento ukazuje rozdíl v odpovědi.
 </template>
 
 ---
 layout: code
 section: Učení
-current: Vysvětlení kódu
+current: Konkrétní kód
 breadcrumb:
   - "AI bez magie"
   - Učení
-  - Vysvětlení kódu
-title: "Ptej se nad konkrétním kódem"
+  - Konkrétní kód
+title: "Nejprve ukaž kód"
 ---
 
 <template #title>
-Ptej se nad konkrétním kódem.
+Nejprve ukaž kód.
 </template>
 
 ```python
@@ -351,8 +394,28 @@ for number in numbers:
     print(number * 2)
 ```
 
+<template #note>
+Bez kódu musí AI hádat, co má vysvětlovat.
+</template>
+
+---
+layout: code
+section: Učení
+current: Zadání vysvětlení
+breadcrumb:
+  - "AI bez magie"
+  - Učení
+  - Zadání vysvětlení
+title: "Potom řekni, co chceš vysvětlit"
+---
+
+<template #title>
+Potom řekni, co chceš vysvětlit.
+</template>
+
 ```text
 Vysvětli tento kód úplnému začátečníkovi.
+
 Postupuj po částech:
 1. co je `numbers`,
 2. co dělá `for`,
@@ -461,12 +524,12 @@ title: "Než chceš kód, chtěj postup"
 ---
 
 <template #title>
-Než chceš kód,<br>
-chtěj postup.
+Nejdřív si nech<br>
+navrhnout postup.
 </template>
 
 <template #subtitle>
-Plán · test · kontrola
+Plán · kód · test · kontrola
 </template>
 
 ---
