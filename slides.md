@@ -773,7 +773,6 @@ title: "Asynchronní programování"
 ---
 
 <template #title>
-Živá ukázka:<br>
 asynchronní programování
 </template>
 
