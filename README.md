@@ -2,7 +2,7 @@
 
 Slidev prezentace založená na interním prezentačním templatu.
 
-Použitá verze templatu: `v0.4.1`.
+Použitá verze templatu: `v0.4.2`.
 
 Template je určený pro živý výklad: jeden slide má nést jednu myšlenku a delší vysvětlení patří do speaker notes.
 
