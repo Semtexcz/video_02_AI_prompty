@@ -343,14 +343,14 @@ title: "Přilož konkrétní problém"
 Přilož konkrétní problém.
 </template>
 
+```text
 Tento kód má vypsat čísla 0–4:
 
-```python
 for i in range(5)
-    print(i)
-```
+  print(i)
 
 Vysvětli chybu a ukaž nejmenší opravu.
+```
 
 ---
 layout: pipeline
