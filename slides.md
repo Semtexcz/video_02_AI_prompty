@@ -107,6 +107,82 @@ Chatovací AI může být ovlivněna aktuální konverzací, pamětí, nastaven�
 ---
 layout: one-idea
 section: Základ
+current: Kontextové okno
+breadcrumb:
+  - "AI bez magie"
+  - Základ
+  - Kontextové okno
+visualVariant: diagram
+title: "AI vidí jen omezený kontext"
+---
+
+<template #title>
+AI vidí jen omezený kontext.
+</template>
+
+<template #visual>
+<div class="flow">
+  <div class="flow-step">
+    <div class="flow-kicker">Instrukce</div>
+    <div class="flow-label">Co má dělat</div>
+  </div>
+  <div class="flow-step">
+    <div class="flow-kicker">Historie</div>
+    <div class="flow-label">Co už zaznělo</div>
+  </div>
+  <div class="flow-step">
+    <div class="flow-kicker">Přílohy</div>
+    <div class="flow-label">S čím pracuje</div>
+  </div>
+  <div class="flow-step" style="border-color: #F11E1E; background: #FFF7F7;">
+    <div class="flow-kicker">Limit</div>
+    <div class="flow-label" style="color: #F11E1E;">Vše se musí vejít</div>
+  </div>
+</div>
+</template>
+
+<template #note>
+Kontextové okno je omezený prostor pro instrukce, historii, přílohy i novou odpověď. Počítá se v tokenech, ne ve zprávách; konkrétní limit závisí na použitém modelu.
+</template>
+
+---
+layout: one-idea
+section: Základ
+current: Praktické limity
+breadcrumb:
+  - "AI bez magie"
+  - Základ
+  - Praktické limity
+visualVariant: comparison
+title: "Dlouhý chat postupně ztrácí přesnost"
+---
+
+<template #title>
+Dlouhý chat postupně ztrácí přesnost.
+</template>
+
+<template #visual>
+<div class="comparison">
+  <div class="comparison-panel">
+    <div class="viz-kicker">Varovné signály</div>
+    <div class="viz-label">AI zapomíná zadání</div>
+    <div class="viz-sub">opakuje se · odporuje si · ignoruje omezení</div>
+  </div>
+  <div class="comparison-panel accent">
+    <div class="viz-kicker">Praktická reakce</div>
+    <div class="viz-label">Obnov kontext</div>
+    <div class="viz-sub">shrň stav · zopakuj pravidla · změň chat</div>
+  </div>
+</div>
+</template>
+
+<template #note>
+Neexistuje univerzální počet zpráv, po kterém se chat zhorší. Záleží na délce zpráv, přílohách a modelu. Při změně tématu začni nový chat; u dlouhého projektu průběžně shrnuj cíl, stav a omezení.
+</template>
+
+---
+layout: one-idea
+section: Základ
 current: Čistota zadání
 breadcrumb:
   - "AI bez magie"
@@ -700,6 +776,36 @@ Odpověď: Je to seznam hodnot v určitém pořadí.
 
 Otázka: Co dělá range()?
 Odpověď:</code></pre>
+
+---
+layout: code
+section: Techniky
+current: Few-shot JSON
+breadcrumb:
+  - "AI bez magie"
+  - Techniky
+  - Few-shot JSON
+title: "Příkladem vynutíš strukturu"
+---
+
+<template #title>
+Příkladem vynutíš strukturu.
+</template>
+
+<pre style="font-size: 18px; line-height: 1.25"><code>Převeď údaje do stejného JSON formátu.
+
+Vstup: Jan, 25 let, Python
+Výstup: { "jmeno": "Jan", "vek": 25, "kurz": "Python" }
+
+Vstup: Petra, 31 let, Datová analýza
+Výstup: { "jmeno": "Petra", "vek": 31, "kurz": "Datová analýza" }
+
+Vstup: Tomáš, 19 let, JavaScript
+Výstup:</code></pre>
+
+<template #note>
+Few-shot není jen pro styl textu. Ukázka vstupu a výstupu pomáhá držet názvy polí, datové typy i přesný formát strukturovaných dat.
+</template>
 
 ---
 layout: code
