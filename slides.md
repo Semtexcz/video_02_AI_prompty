@@ -868,31 +868,6 @@ Shrň dosavadní konverzaci:
 ```
 
 ---
-layout: code
-section: Bezpečnost
-current: Chybná odpověď
-breadcrumb:
-  - "AI bez magie"
-  - Bezpečnost
-  - Chybná odpověď
-title: "Sebevědomá odpověď může být špatně"
----
-
-<template #title>
-Sebevědomá odpověď může být špatně.
-</template>
-
-```text
-Příklad špatné odpovědi:
-
-Použij `list.average()` pro výpočet průměru známek.
-
-Problém:
-v Pythonu žádná metoda `list.average()`
-neexistuje.
-```
-
----
 layout: pipeline
 section: Bezpečnost
 current: Ověření
@@ -961,76 +936,6 @@ Pět otázek před odesláním.
   </div>
 </div>
 </template>
-
----
-layout: code
-section: Shrnutí
-current: Copy prompt 1
-breadcrumb:
-  - "AI bez magie"
-  - Shrnutí
-  - Copy prompt 1
-title: "Prompt ke kopírování: vysvětlení"
----
-
-<template #title>
-Prompt ke kopírování: vysvětlení.
-</template>
-
-```text
-Jsi trpělivý lektor Pythonu.
-Úplnému začátečníkovi vysvětli `for` cyklus.
-Student zná `print()` a proměnné.
-Použij krátký příklad v Pythonu a vysvětlení krok po kroku.
-Na konci přidej jedno krátké cvičení bez řešení.
-```
-
----
-layout: code
-section: Shrnutí
-current: Copy prompt 2
-breadcrumb:
-  - "AI bez magie"
-  - Shrnutí
-  - Copy prompt 2
-title: "Prompt ke kopírování: debugging"
----
-
-<template #title>
-Prompt ke kopírování: debugging.
-</template>
-
-```text
-Tento kód má vypsat čísla 0 až 4, ale padá:
-
-for i in range(5)
-    print(i)
-
-Najdi chybu, vysvětli ji jednoduše
-a ukaž nejmenší možnou opravu.
-```
-
----
-layout: code
-section: Shrnutí
-current: Copy prompt 3
-breadcrumb:
-  - "AI bez magie"
-  - Shrnutí
-  - Copy prompt 3
-title: "Prompt ke kopírování: projekt"
----
-
-<template #title>
-Prompt ke kopírování: projekt.
-</template>
-
-```text
-Pomoz mi napsat malý ToDo CLI projekt v Pythonu pro začátečníka.
-Chci funkce přidat úkol, vypsat úkoly a dokončit úkol.
-Použij jeden soubor, seznam slovníků a krátký čitelný kód.
-Nejdřív ukaž plán, potom první verzi a nakonec jeden test.
-```
 
 ---
 layout: statement
