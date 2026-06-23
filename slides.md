@@ -190,8 +190,7 @@ Soukromý projekt bez kontextu nefunguje.
 <template #left>
 
 <div style="font-size: 18px; line-height: 1.4; font-weight: 500;">
-Převeď knihu na audioknihu<br>
-pomocí aplikace BookVoice.
+Napiš mi příkaz pro převod PDF na audioknihu pomocí aplikace Bookvoice.
 </div>
 
 </template>
