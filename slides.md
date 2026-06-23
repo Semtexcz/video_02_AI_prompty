@@ -23,8 +23,8 @@ section: Základ
 current: Problém
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Problém
+  - Co je to prompt?
+  - AI doplňuje to, co neřekneš
 visualVariant: comparison
 title: "AI doplňuje to, co neřekneš"
 ---
@@ -54,8 +54,8 @@ section: Základ
 current: Verdikt
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Verdikt
+  - Jak AI "vidí" váš prompt
+  - První odpověď není verdikt
 mode: vertical
 steps:
   - "Nedostal jsem, co jsem chtěl"
@@ -75,8 +75,8 @@ section: Základ
 current: Historie chatu
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Historie chatu
+  - Jak AI "vidí" váš prompt
+  - Stejný prompt, jiný kontext
 visualVariant: comparison
 title: "Stejný prompt, jiný kontext"
 ---
@@ -110,8 +110,8 @@ section: Základ
 current: Kontextové okno
 breadcrumb:
   - "AI bez magie"
-  - Základ
   - Kontextové okno
+  - AI vidí jen omezený kontext
 visualVariant: diagram
 title: "AI vidí jen omezený kontext"
 ---
@@ -151,8 +151,8 @@ section: Základ
 current: Praktické limity
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Praktické limity
+  - Kontextové okno
+  - Dlouhý chat ztrácí přesnost
 visualVariant: comparison
 title: "Dlouhý chat postupně ztrácí přesnost"
 ---
@@ -186,8 +186,8 @@ section: Základ
 current: Čistota zadání
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Čistota zadání
+  - Proč jsou dobré prompty konkrétní
+  - Čisté zadání snižuje hádání
 visualVariant: diagram
 title: "Čisté zadání snižuje hádání"
 ---
@@ -223,8 +223,8 @@ section: Základ
 current: Zdroj
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Zdroj
+  - Proč jsou dobré prompty konkrétní
+  - Když AI neví, přidej zdroj
 title: "Když AI neví, přidej zdroj"
 ---
 
@@ -248,8 +248,8 @@ section: Základ
 current: Interní kontext
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Interní kontext
+  - Proč jsou dobré prompty konkrétní
+  - Soukromý projekt bez kontextu
 title: "Soukromý projekt bez kontextu nefunguje"
 leftTitle: ""
 rightTitle: ""
@@ -288,8 +288,8 @@ section: Základ
 current: Vzorec
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Vzorec
+  - Proč jsou dobré prompty konkrétní
+  - Pět částí dobrého promptu
 visualVariant: equation
 title: "Pět částí dobrého promptu"
 ---
@@ -318,8 +318,9 @@ section: Základ
 current: Komu a jak
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Komu a jak
+  - Praktické tipy pro lepší promptování
+  - Specifikujte publikum
+  - Řekni, komu a jak
 leftTitle: ""
 rightTitle: ""
 leftKicker: ""
@@ -357,8 +358,9 @@ section: Základ
 current: Anatomie
 breadcrumb:
   - "AI bez magie"
-  - Základ
-  - Anatomie
+  - Praktické tipy pro lepší promptování
+  - Určete formát výstupu
+  - Anatomie praktického promptu
 title: "Anatomie praktického promptu"
 ---
 
@@ -380,8 +382,8 @@ section: Role
 current: Nestačí
 breadcrumb:
   - "AI bez magie"
-  - Role
-  - Nestačí
+  - Role prompting
+  - Role bez kontextu nestačí
 leftTitle: ""
 rightTitle: ""
 leftKicker: ""
@@ -421,8 +423,8 @@ section: Role
 current: Výsledek
 breadcrumb:
   - "AI bez magie"
-  - Role
-  - Výsledek
+  - Role prompting
+  - Kontext změní výsledek
 title: "Kontext změní výsledek"
 leftTitle: ""
 rightTitle: ""
@@ -464,8 +466,9 @@ section: Učení
 current: Konkrétní kód
 breadcrumb:
   - "AI bez magie"
-  - Učení
-  - Konkrétní kód
+  - Chain of Thought
+  - Příklad 1 - vysvětlení konkrétního konceptu
+  - Nejprve ukaž kód
 title: "Nejprve ukaž kód"
 ---
 
@@ -490,8 +493,9 @@ section: Učení
 current: Zadání vysvětlení
 breadcrumb:
   - "AI bez magie"
-  - Učení
-  - Zadání vysvětlení
+  - Chain of Thought
+  - Příklad 1 - vysvětlení konkrétního konceptu
+  - Potom řekni, co chceš vysvětlit
 title: "Potom řekni, co chceš vysvětlit"
 ---
 
@@ -514,8 +518,9 @@ section: Debugging
 current: Zadání chyby
 breadcrumb:
   - "AI bez magie"
-  - Debugging
-  - Zadání chyby
+  - Chain of Thought
+  - Příklad 2 - hledání chyby v kódu
+  - Debugging začíná kontextem
 leftTitle: ""
 rightTitle: ""
 leftKicker: ""
@@ -553,8 +558,9 @@ section: Debugging
 current: Konkrétní chyba
 breadcrumb:
   - "AI bez magie"
-  - Debugging
-  - Konkrétní chyba
+  - Chain of Thought
+  - Příklad 2 - hledání chyby v kódu
+  - Přilož konkrétní problém
 title: "Přilož konkrétní problém"
 ---
 
@@ -578,8 +584,9 @@ section: Debugging
 current: Šablona
 breadcrumb:
   - "AI bez magie"
-  - Debugging
-  - Šablona
+  - Chain of Thought
+  - Příklad 2 - hledání chyby v kódu
+  - Co přiložit k debuggingu
 mode: vertical
 steps:
   - "Co má kód dělat"
@@ -604,8 +611,9 @@ section: Řešení úloh
 current: Postup
 breadcrumb:
   - "AI bez magie"
-  - Řešení úloh
-  - Postup
+  - Chain of Thought
+  - Příklad 3 - generování jednoduchého programu
+  - Nejdřív si nech navrhnout postup
 title: "Než chceš kód, chtěj postup"
 ---
 
@@ -624,8 +632,9 @@ section: Řešení úloh
 current: Známky
 breadcrumb:
   - "AI bez magie"
-  - Řešení úloh
-  - Známky
+  - Chain of Thought
+  - Příklad 3 - generování jednoduchého programu
+  - Zadej konkrétní úlohu
 title: "Zadej konkrétní úlohu"
 ---
 
@@ -650,8 +659,9 @@ section: Tvorba
 current: Rozsah
 breadcrumb:
   - "AI bez magie"
-  - Tvorba
-  - Rozsah
+  - Nejčastější chyby při promptování
+  - Příliš mnoho věcí najednou
+  - Velký projekt zmenši na MVP
 leftTitle: ""
 rightTitle: ""
 leftKicker: ""
@@ -689,8 +699,8 @@ section: Tvorba
 current: Projekt
 breadcrumb:
   - "AI bez magie"
-  - Tvorba
-  - Projekt
+  - Iterativní práce s AI
+  - Začni projektem v malém
 title: "Začni projektem v malém"
 ---
 
@@ -712,8 +722,9 @@ section: Učení
 current: Cvičení
 breadcrumb:
   - "AI bez magie"
-  - Učení
-  - Cvičení
+  - Praktické tipy pro lepší promptování
+  - Rozdělte komplexní úlohy
+  - Nech AI dávkovat obtížnost
 title: "Nech AI dávkovat obtížnost"
 ---
 
@@ -737,8 +748,8 @@ section: Techniky
 current: Few-shot princip
 breadcrumb:
   - "AI bez magie"
-  - Techniky
-  - Few-shot princip
+  - Few-shot prompting
+  - Když nestačí popis, ukaž vzor
 title: "Když nestačí popis, ukaž vzor"
 ---
 
@@ -757,8 +768,8 @@ section: Techniky
 current: Few-shot příklad
 breadcrumb:
   - "AI bez magie"
-  - Techniky
-  - Few-shot příklad
+  - Few-shot prompting
+  - Ukaž požadovaný styl
 title: "Ukaž požadovaný styl"
 ---
 
@@ -783,8 +794,8 @@ section: Techniky
 current: Few-shot JSON
 breadcrumb:
   - "AI bez magie"
-  - Techniky
-  - Few-shot JSON
+  - Few-shot prompting
+  - Příkladem vynutíš strukturu
 title: "Příkladem vynutíš strukturu"
 ---
 
@@ -811,8 +822,9 @@ section: Praxe
 current: Dokumentace
 breadcrumb:
   - "AI bez magie"
-  - Praxe
-  - Dokumentace
+  - Nejčastější chyby při promptování
+  - Chybějící kontext
+  - Pracuj s přiloženým textem
 title: "Pracuj s přiloženým textem"
 ---
 
@@ -838,8 +850,9 @@ section: Praxe
 current: Code review
 breadcrumb:
   - "AI bez magie"
-  - Praxe
-  - Code review
+  - Nejčastější chyby při promptování
+  - Ignorování halucinací
+  - Review bez přepisování
 title: "Review bez přepisování"
 ---
 
@@ -869,8 +882,8 @@ section: Spolupráce
 current: Async demo
 breadcrumb:
   - "AI bez magie"
-  - Spolupráce
-  - Async demo
+  - Iterativní práce s AI
+  - Asynchronní programování
 kicker: "Živá ukázka"
 title: "Asynchronní programování"
 ---
@@ -892,8 +905,8 @@ section: Spolupráce
 current: Async prompty 1
 breadcrumb:
   - "AI bez magie"
-  - Spolupráce
-  - Async prompty 1
+  - Iterativní práce s AI
+  - Iterace zlepšuje složitá témata
 title: "Iterace zlepšuje složitá témata"
 ---
 
@@ -924,8 +937,8 @@ section: Spolupráce
 current: Async prompty 2
 breadcrumb:
   - "AI bez magie"
-  - Spolupráce
-  - Async prompty 2
+  - Iterativní práce s AI
+  - Přidej příklad a formát
 title: "Přidej příklad a formát"
 ---
 
@@ -958,8 +971,8 @@ section: Spolupráce
 current: Shrnutí kontextu
 breadcrumb:
   - "AI bez magie"
-  - Spolupráce
-  - Shrnutí kontextu
+  - Iterativní práce s AI
+  - Po 20 zprávách si nech shrnout stav
 title: "Po 20 zprávách si nech shrnout stav"
 ---
 
@@ -984,8 +997,9 @@ section: Bezpečnost
 current: Ověření
 breadcrumb:
   - "AI bez magie"
-  - Bezpečnost
-  - Ověření
+  - Praktické tipy pro lepší promptování
+  - Ověřujte fakta
+  - Ověřuj na konkrétním cyklu
 mode: snake
 columns: 3
 steps:
@@ -1013,8 +1027,8 @@ section: Shrnutí
 current: Tahák
 breadcrumb:
   - "AI bez magie"
-  - Shrnutí
-  - Tahák
+  - Praktické tipy pro lepší promptování
+  - Pět otázek před odesláním
 visualVariant: diagram
 title: "Pět otázek před odesláním"
 ---
@@ -1054,7 +1068,7 @@ section: Shrnutí
 current: Hlavní myšlenka
 breadcrumb:
   - "AI bez magie"
-  - Shrnutí
+  - Praktické tipy pro lepší promptování
   - Hlavní myšlenka
 title: "Čím konkrétnější kontext, tím použitelnější výstup"
 ---
