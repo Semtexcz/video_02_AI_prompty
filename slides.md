@@ -75,22 +75,14 @@ Prompt není jen otázka.
 </template>
 
 ---
-layout: pipeline
+layout: one-idea
 section: Základ
 current: Vzorec
 breadcrumb:
   - "AI bez magie"
   - Základ
   - Vzorec
-mode: snake
-columns: 3
-steps:
-  - "1 · Role"
-  - "2 · Cíl"
-  - "3 · Kontext"
-  - "4 · Formát"
-  - "5 · Omezení"
-active: 4
+visualVariant: equation
 title: "Pět částí dobrého promptu"
 ---
 
@@ -98,8 +90,18 @@ title: "Pět částí dobrého promptu"
 Pět částí dobrého promptu.
 </template>
 
-<template #note>
-Nejde o magickou formuli. Jde o přesné zadání.
+<template #visual>
+<div class="equation">
+  <div class="term" v-click>Role</div>
+  <div class="operator">+</div>
+  <div class="term" v-click>Cíl</div>
+  <div class="operator">+</div>
+  <div class="term" v-click>Kontext</div>
+  <div class="operator">+</div>
+  <div class="term accent" v-click>Formát</div>
+  <div class="operator">+</div>
+  <div class="term" v-click>Omezení</div>
+</div>
 </template>
 
 ---
@@ -341,7 +343,6 @@ title: "Přilož konkrétní problém"
 Přilož konkrétní problém.
 </template>
 
-````text
 Tento kód má vypsat čísla 0–4:
 
 ```python
@@ -350,7 +351,6 @@ for i in range(5)
 ```
 
 Vysvětli chybu a ukaž nejmenší opravu.
-````
 
 ---
 layout: pipeline
@@ -414,15 +414,15 @@ title: "Zadej pořadí výstupu"
 ---
 
 <template #title>
-Zadej pořadí výstupu.
+Řekni pořadí práce.
 </template>
 
 ```text
 Vyřeš úlohu v Pythonu pro začátečníka.
-1. Nejprve navrhni stručný postup.
-2. Potom napiš krátký kód.
-3. Ukaž jeden testovací příklad.
-4. Vysvětli jednu častou chybu.
+1. Navrhni stručný postup.
+2. Napiš krátký kód.
+3. Ukaž jeden test.
+4. Přidej jednu častou chybu.
 ```
 
 ---
@@ -454,12 +454,35 @@ Napiš kalkulačku v Pythonu.
 <template #right>
 
 ```text
-Napiš krátkou kalkulačku pro terminál.
-Použij if a operace +, −, ×, ÷.
-Kód okomentuj pro začátečníka.
+Chybí:
+- terminál nebo GUI?
+- jaké operace?
+- pro koho je kód?
 ```
 
 </template>
+
+---
+layout: code
+section: Tvorba
+current: Lepší prompt
+breadcrumb:
+  - "AI bez magie"
+  - Tvorba
+  - Lepší prompt
+title: "Upřesni prostředí i rozsah"
+---
+
+<template #title>
+Upřesni prostředí i rozsah.
+</template>
+
+```text
+Napiš krátkou kalkulačku pro terminál.
+Použij if a operace +, -, *, /.
+Vstup načítej přes input().
+Kód okomentuj pro začátečníka.
+```
 
 ---
 layout: code
@@ -534,16 +557,14 @@ title: "Ukaž požadovaný styl"
 Ukaž požadovaný styl.
 </template>
 
-```text
-Otázka: Co dělá len()?
+<pre><code>Otázka: Co dělá len()?
 Odpověď: Vrací počet prvků v objektu.
 
 Otázka: Co je list?
 Odpověď: Ukládá více hodnot v pořadí.
 
 Otázka: Co dělá range()?
-Odpověď:
-```
+Odpověď: <span v-click>Vrací posloupnost čísel.</span></code></pre>
 
 ---
 layout: code
@@ -557,15 +578,14 @@ title: "Proměň dokumentaci v akci"
 ---
 
 <template #title>
-Proměň dokumentaci v akci.
+Z dokumentace vytáhni akci.
 </template>
 
 ```text
-Z dokumentace níže vytáhni pouze:
-1. k čemu funkce slouží,
-2. minimální funkční příklad,
-3. jednu častou chybu začátečníků.
-
+Z dokumentace vytáhni jen:
+1. co funkce dělá,
+2. minimální příklad,
+3. jednu častou chybu.
 Používej jen informace z přiloženého textu.
 ```
 
@@ -581,17 +601,16 @@ title: "Code review má být učitelné"
 ---
 
 <template #title>
-Code review má být učitelné.
+Review bez přepisování.
 </template>
 
 ```text
 Zkontroluj tento kód začátečníka.
 Vrať pouze:
-- chyby, které brání spuštění,
+- chybu, která brání spuštění,
 - jedno možné zjednodušení,
-- jednu věc, která je napsaná dobře.
-
-Kód nepřepisuj celý.
+- jednu věc, která je dobře.
+Nepřepisuj celý kód.
 ```
 
 ---
