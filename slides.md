@@ -901,17 +901,22 @@ title: "Iterace zlepšuje složitá témata"
 Iterace zlepšuje složitá témata.
 </template>
 
-<pre style="font-size: 19px; line-height: 1.28"><code>Prompt 1
+Prompt 1:
+```text
 Vysvětli mi async v Pythonu.
+```
 
-Prompt 2
+Prompt 2:
+```text
+
 Jsem začátečník v Pythonu.
 Znám funkce, for cyklus a práci se seznamem,
 ale nerozumím asynchronnímu programování.
 
 Vysvětli mi rozdíl mezi běžným a asynchronním kódem
 na jednoduché analogii z běžného života.
-Zatím nepoužívej žádné externí knihovny.</code></pre>
+Zatím nepoužívej žádné externí knihovny.
+```
 
 ---
 layout: code
@@ -928,22 +933,24 @@ title: "Přidej příklad a formát"
 Přidej příklad a formát.
 </template>
 
-<pre style="font-size: 18px; line-height: 1.26"><code>Prompt 3
+```text
 Teď mi ukaž minimální příklad v Pythonu
 pomocí `asyncio.sleep()`.
 
 Nejdřív ukaž synchronní verzi,
 potom asynchronní verzi
 a nakonec vysvětli rozdíl krok po kroku.
+```
 
-Prompt 4
+```text
 Zjednoduš vysvětlení pro studenta,
 který se v tom ztratil.
 
 Použij tabulku:
 * co se děje v synchronní verzi,
 * co se děje v asynchronní verzi,
-* proč je async užitečný.</code></pre>
+* proč je async užitečný.
+```
 
 ---
 layout: code
