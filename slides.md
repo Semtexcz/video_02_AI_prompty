@@ -434,10 +434,6 @@ breadcrumb:
   - Tvorba
   - Kalkulačka
 mode: vertical
-leftTitle: "Neurčité zadání"
-rightTitle: "Vymezený program"
-leftKicker: "Mnoho možných řešení"
-rightKicker: "Jasný rozsah"
 leftVariant: bad
 rightVariant: good
 title: "Omez prostředí i funkce"
