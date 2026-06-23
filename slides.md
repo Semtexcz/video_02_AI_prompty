@@ -167,30 +167,45 @@ Nevymýšlej informace mimo zdroj.
 ```
 
 ---
-layout: code
+layout: text-compare
 section: Základ
 current: Interní kontext
 breadcrumb:
   - "AI bez magie"
   - Základ
   - Interní kontext
-title: "Soukromý projekt? Přilož interní kontext"
+title: "Soukromý projekt bez kontextu nefunguje"
+leftTitle: ""
+rightTitle: ""
+leftKicker: "Slabý prompt"
+rightKicker: "Silný prompt"
+leftVariant: bad
+rightVariant: good
 ---
 
 <template #title>
-Soukromý projekt? Přilož interní kontext.
+Soukromý projekt bez kontextu nefunguje.
 </template>
 
-<pre style="font-size: 18px; line-height: 1.28"><code>Interní dokumentace BookVoice:
-- Projekt převádí text knihy na audio.
-- Vstup: kapitola knihy.
-- Výstup: audio soubor + metadata.
-- Nepoužívej externí službu bez souhlasu.
+<template #left>
 
-Prompt:
-Použij pouze tuto dokumentaci.
-Navrhni první malý krok implementace.
-Vrať: cíl, funkce, datovou strukturu.</code></pre>
+<div style="font-size: 18px; line-height: 1.4; font-weight: 500;">
+Převeď knihu na audioknihu<br>
+pomocí aplikace BookVoice.
+</div>
+
+</template>
+
+<template #right>
+
+<div style="font-size: 18px; line-height: 1.4; font-weight: 500;">
+Zde máš dokumentaci projektu BookVoice.<br><br>
+Z přiloženého PDF vytvoř audioknihu v češtině.<br>
+Výstup: MP3 soubory po kapitolách.<br>
+Použij postup a omezení z dokumentace.
+</div>
+
+</template>
 
 ---
 layout: one-idea
@@ -366,10 +381,6 @@ Tohle je list v Pythonu.
 Má položky v určitém pořadí.
 ```
 
-</template>
-
-<template #note>
-První slide ukazuje rozdíl v promptu. Tento ukazuje rozdíl v odpovědi.
 </template>
 
 ---
@@ -767,6 +778,7 @@ asynchronní programování
 </template>
 
 <template #subtitle>
+Neučíme async. Ukazujeme iteraci promptu.<br><br>
 1. Vágní prompt<br>
 2. Přidání úrovně studenta<br>
 3. Přidání příkladu a formátu
