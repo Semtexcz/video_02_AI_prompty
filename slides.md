@@ -36,14 +36,14 @@ AI doplňuje to, co neřekneš.
 <template #visual>
 <div class="comparison">
   <div class="comparison-panel" v-click>
-    <div class="viz-kicker">Krátký dotaz</div>
-    <div class="viz-label">Málo kontextu</div>
-    <div class="viz-sub">→ obecná odpověď</div>
+    <div class="viz-kicker">Málo kontextu</div>
+    <div class="viz-label">Obecná odpověď</div>
+    <div class="viz-sub">„Vysvětli for cyklus.“</div>
   </div>
   <div class="comparison-panel accent" v-click>
-    <div class="viz-kicker">Konkrétní prompt</div>
-    <div class="viz-label">Jasné mantinely</div>
-    <div class="viz-sub">→ použitelná odpověď</div>
+    <div class="viz-kicker">Konkrétní kontext</div>
+    <div class="viz-label">Použitelná odpověď</div>
+    <div class="viz-sub">začátečník · příklad · Python</div>
   </div>
 </div>
 </template>
@@ -94,13 +94,13 @@ Pět částí dobrého promptu.
 <div class="equation">
   <div class="term" v-click>Role</div>
   <div class="operator">+</div>
-  <div class="term" v-click>Cíl</div>
+  <div class="term" v-click>Úkol</div>
   <div class="operator">+</div>
   <div class="term" v-click>Kontext</div>
   <div class="operator">+</div>
-  <div class="term accent" v-click>Formát</div>
+  <div class="term" v-click>Formát</div>
   <div class="operator">+</div>
-  <div class="term" v-click>Omezení</div>
+  <div class="term accent" v-click>Omezení</div>
 </div>
 </template>
 
@@ -112,10 +112,10 @@ breadcrumb:
   - "AI bez magie"
   - Základ
   - Konkrétnost
-leftTitle: "Vágní"
-rightTitle: "Konkrétní"
-leftKicker: "Málo kontextu"
-rightKicker: "Jasné očekávání"
+leftTitle: ""
+rightTitle: ""
+leftKicker: ""
+rightKicker: ""
 leftVariant: bad
 rightVariant: good
 title: "Řekni, komu a jak"
@@ -151,116 +151,82 @@ breadcrumb:
   - "AI bez magie"
   - Základ
   - Anatomie
-title: "Anatomie výukového promptu"
+title: "Anatomie praktického promptu"
 ---
 
 <template #title>
-Anatomie výukového promptu.
+Anatomie praktického promptu.
 </template>
 
 ```text
-Jsi trpělivý lektor Pythonu.          # role
-Vysvětli úplnému začátečníkovi list. # cíl + publikum
-Použij analogii a krátký kód.         # formát
-Na závěr přidej 3minutové cvičení.    # omezení
+Jsi trpělivý lektor Pythonu.                    # role
+Vysvětli úplnému začátečníkovi for cyklus.      # úkol
+Student umí print() a proměnné.                 # kontext
+Použij krátký kód a vysvětlení krok po kroku.   # formát
+Nepoužívej odborné termíny bez vysvětlení.      # omezení
 ```
 
 ---
-layout: one-idea
+layout: text-compare
 section: Role
 current: Perspektiva
 breadcrumb:
   - "AI bez magie"
   - Role
   - Perspektiva
-visualVariant: diagram
-title: "Role nastaví perspektivu"
+leftTitle: ""
+rightTitle: ""
+leftKicker: ""
+rightKicker: ""
+leftVariant: bad
+rightVariant: good
+title: "Role bez kontextu nestačí"
 ---
 
 <template #title>
-Stejná otázka. Jiná odpověď.
+Role bez kontextu nestačí.
 </template>
 
-<template #visual>
-<div class="flow">
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Otázka</div>
-    <div class="flow-label">Co je list?</div>
-    <div class="flow-sub">Stejný vstup</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Senior developer</div>
-    <div class="flow-label">Přesnost</div>
-    <div class="flow-sub">typy · složitost · idiomy</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Lektor začátečníků</div>
-    <div class="flow-label">Srozumitelnost</div>
-    <div class="flow-sub">analogie · příklad · cvičení</div>
-  </div>
-</div>
+<template #left>
+
+```text
+Jsi senior developer.
+Co je list?
+```
+
+</template>
+
+<template #right>
+
+```text
+Jsi trpělivý lektor Pythonu.
+Student zná proměnné, ale nezná seznamy.
+Vysvětli list na krátkém příkladu.
+```
+
 </template>
 
 ---
 layout: code
 section: Role
-current: Role prompt
+current: List
 breadcrumb:
   - "AI bez magie"
   - Role
-  - Role prompt
-title: "Krátká role stačí"
+  - List
+title: "Kontext změní výsledek"
 ---
 
 <template #title>
-Krátká role stačí.
+Kontext změní výsledek.
 </template>
 
 ```text
 Jsi trpělivý lektor Pythonu.
-Vysvětluj jednoduše, prakticky
-a bez zbytečné teorie.
+Student zná proměnné, ale nezná seznamy.
+Vysvětli list na příkladu nákupního seznamu.
+Použij jeden krátký Python příklad.
 ```
-
-<template #note>
-Role zpřesňuje styl odpovědi. Nenahrazuje cíl ani kontext.
-</template>
-
----
-layout: one-idea
-section: Učení
-current: Koncept
-breadcrumb:
-  - "AI bez magie"
-  - Učení
-  - Koncept
-visualVariant: diagram
-title: "Nech si koncept ukázat i procvičit"
----
-
-<template #title>
-Od vysvětlení rovnou k procvičení.
-</template>
-
-<template #visual>
-<div class="flow">
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">1</div>
-    <div class="flow-label">Koncept</div>
-    <div class="flow-sub">Co je seznam?</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">2</div>
-    <div class="flow-label">Ukázka</div>
-    <div class="flow-sub">vytvoření · index · append()</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">3</div>
-    <div class="flow-label">Cvičení</div>
-    <div class="flow-sub">jedna malá úloha bez řešení</div>
-  </div>
-</div>
-</template>
 
 ---
 layout: code
@@ -270,22 +236,28 @@ breadcrumb:
   - "AI bez magie"
   - Učení
   - Vysvětlení kódu
-title: "Ptej se na části kódu"
+title: "Ptej se nad konkrétním kódem"
 ---
 
 <template #title>
-Ptej se na části kódu.
+Ptej se nad konkrétním kódem.
 </template>
+
+````md magic-move
+```python
+numbers = [1, 2, 3]
+for number in numbers:
+    print(number * 2)
+```
 
 ```text
 Vysvětli tento kód úplnému začátečníkovi.
-
 Postupuj po částech:
-1. účel programu,
-2. proměnné,
-3. cyklus,
-4. výsledný výstup.
+1. co je `numbers`,
+2. co dělá `for`,
+3. co vypíše `print(number * 2)`.
 ```
+````
 
 ---
 layout: text-compare
@@ -295,10 +267,10 @@ breadcrumb:
   - "AI bez magie"
   - Debugging
   - Zadání chyby
-leftTitle: "AI musí hádat"
-rightTitle: "AI může hledat"
-leftKicker: "Chybí vše důležité"
-rightKicker: "Kód + očekávání + úkol"
+leftTitle: ""
+rightTitle: ""
+leftKicker: ""
+rightKicker: ""
 leftVariant: bad
 rightVariant: good
 title: "Debugging začíná kontextem"
@@ -314,14 +286,12 @@ Debugging začíná kontextem.
 Můj kód nefunguje.
 ```
 
-Jaký kód? Jaká chyba? Co čekáš?
-
 </template>
 
 <template #right>
 
 ```text
-Kód má vypsat čísla 0–4.
+Kód má vypsat čísla 0 až 4.
 Najdi chybu, vysvětli proč vzniká
 a ukaž nejmenší opravu.
 ```
@@ -344,36 +314,35 @@ Přilož konkrétní problém.
 </template>
 
 ```text
-Tento kód má vypsat čísla 0–4:
+Tento kód má vypsat čísla 0 až 4:
 
 for i in range(5)
-  print(i)
+    print(i)
 
 Vysvětli chybu a ukaž nejmenší opravu.
 ```
 
 ---
-layout: pipeline
+layout: code
 section: Debugging
 current: Šablona
 breadcrumb:
   - "AI bez magie"
   - Debugging
   - Šablona
-mode: snake
-columns: 2
-steps:
-  - "1 · Co má kód dělat"
-  - "2 · Kód"
-  - "3 · Chyba nebo výstup"
-  - "4 · Očekávaný výstup"
-active: 0
-title: "Čtyři vstupy pro debugging"
+title: "Co přiložit k debuggingu"
 ---
 
 <template #title>
-Čtyři vstupy pro debugging.
+Co přiložit k debuggingu.
 </template>
+
+```text
+1. Co má kód dělat
+2. Kód
+3. Chybu nebo aktuální výstup
+4. Očekávaný výstup
+```
 
 ---
 layout: pipeline
@@ -399,26 +368,29 @@ Nechtěj jen hotový kód.
 </template>
 
 <template #note>
-Strukturovaný postup se lépe chápe, testuje i opravuje.
+Když si vynutíš postup, lépe chápeš řešení i jeho chyby.
 </template>
 
 ---
 layout: code
 section: Řešení úloh
-current: Prompt
+current: Známky
 breadcrumb:
   - "AI bez magie"
   - Řešení úloh
-  - Prompt
-title: "Zadej pořadí výstupu"
+  - Známky
+title: "Zadej konkrétní úlohu"
 ---
 
 <template #title>
-Řekni pořadí práce.
+Zadej konkrétní úlohu.
 </template>
 
 ```text
-Vyřeš úlohu v Pythonu pro začátečníka.
+Vyřeš úlohu v Pythonu pro začátečníka:
+načti 5 známek, ulož je do seznamu
+a spočítej průměr.
+
 1. Navrhni stručný postup.
 2. Napiš krátký kód.
 3. Ukaž jeden test.
@@ -428,25 +400,28 @@ Vyřeš úlohu v Pythonu pro začátečníka.
 ---
 layout: text-compare
 section: Tvorba
-current: Kalkulačka
+current: Rozsah
 breadcrumb:
   - "AI bez magie"
   - Tvorba
-  - Kalkulačka
-mode: vertical
+  - Rozsah
+leftTitle: ""
+rightTitle: ""
+leftKicker: ""
+rightKicker: ""
 leftVariant: bad
 rightVariant: good
-title: "Omez prostředí i funkce"
+title: "Omez prostředí i rozsah"
 ---
 
 <template #title>
-Omez prostředí i funkce.
+Omez prostředí i rozsah.
 </template>
 
 <template #left>
 
 ```text
-Napiš kalkulačku v Pythonu.
+Napiš ToDo aplikaci v Pythonu.
 ```
 
 </template>
@@ -454,10 +429,9 @@ Napiš kalkulačku v Pythonu.
 <template #right>
 
 ```text
-Chybí:
-- terminál nebo GUI?
-- jaké operace?
-- pro koho je kód?
+Napiš ToDo CLI pro začátečníka.
+Použij jen seznam slovníků.
+Funkce: přidat, vypsat, dokončit.
 ```
 
 </template>
@@ -465,23 +439,24 @@ Chybí:
 ---
 layout: code
 section: Tvorba
-current: Lepší prompt
+current: Projekt
 breadcrumb:
   - "AI bez magie"
   - Tvorba
-  - Lepší prompt
-title: "Upřesni prostředí i rozsah"
+  - Projekt
+title: "Začni projektem v malém"
 ---
 
 <template #title>
-Upřesni prostředí i rozsah.
+Začni projektem v malém.
 </template>
 
 ```text
-Napiš krátkou kalkulačku pro terminál.
-Použij if a operace +, -, *, /.
-Vstup načítej přes input().
-Kód okomentuj pro začátečníka.
+Pomoz mi navrhnout malý ToDo CLI projekt v Pythonu.
+Je pro začátečníka.
+Použij funkce `add_task`, `list_tasks`, `complete_task`.
+Data ukládej jen do seznamu slovníků.
+Nejdřív ukaž plán souboru a funkcí, pak první verzi kódu.
 ```
 
 ---
@@ -507,39 +482,23 @@ Ke každé přidej očekávaný výstup.
 ```
 
 ---
-layout: one-idea
+layout: statement
 section: Techniky
-current: Few-shot
+current: Few-shot princip
 breadcrumb:
   - "AI bez magie"
   - Techniky
-  - Few-shot
-visualVariant: diagram
-title: "Příklad je přesnější než popis"
+  - Few-shot princip
+title: "Když nestačí popis, ukaž vzor"
 ---
 
 <template #title>
-Příklad je přesnější než popis.
+Když nestačí popis,<br>
+ukaž vzor.
 </template>
 
-<template #visual>
-<div class="flow">
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Ukázka 1</div>
-    <div class="flow-label">Vstup → výstup</div>
-    <div class="flow-sub">AI vidí formát</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Ukázka 2</div>
-    <div class="flow-label">Vstup → výstup</div>
-    <div class="flow-sub">AI vidí styl</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Nový vstup</div>
-    <div class="flow-label">Vstup → ?</div>
-    <div class="flow-sub">AI pokračuje ve vzoru</div>
-  </div>
-</div>
+<template #subtitle>
+Few-shot = krátké příklady vstupu a výstupu
 </template>
 
 ---
@@ -557,14 +516,18 @@ title: "Ukaž požadovaný styl"
 Ukaž požadovaný styl.
 </template>
 
-<pre><code>Otázka: Co dělá len()?
+```text
+Odpovídej jednou krátkou větou pro začátečníka.
+
+Otázka: Co dělá len()?
 Odpověď: Vrací počet prvků v objektu.
 
 Otázka: Co je list?
-Odpověď: Ukládá více hodnot v pořadí.
+Odpověď: Je to seznam hodnot v určitém pořadí.
 
 Otázka: Co dělá range()?
-Odpověď: <span v-click>Vrací posloupnost čísel.</span></code></pre>
+Odpověď:
+```
 
 ---
 layout: code
@@ -574,19 +537,25 @@ breadcrumb:
   - "AI bez magie"
   - Praxe
   - Dokumentace
-title: "Proměň dokumentaci v akci"
+title: "Pracuj s přiloženým textem"
 ---
 
 <template #title>
-Z dokumentace vytáhni akci.
+Pracuj s přiloženým textem.
 </template>
 
 ```text
-Z dokumentace vytáhni jen:
-1. co funkce dělá,
-2. minimální příklad,
+Použij jen tento text z dokumentace:
+
+pathlib.Path.read_text()
+Return the decoded contents of the pointed-to file as a string.
+The encoding is inferred from locale by default.
+
+Z textu vytáhni:
+1. co metoda dělá,
+2. minimální příklad použití,
 3. jednu častou chybu.
-Používej jen informace z přiloženého textu.
+Nevymýšlej informace mimo přiložený text.
 ```
 
 ---
@@ -597,7 +566,7 @@ breadcrumb:
   - "AI bez magie"
   - Praxe
   - Code review
-title: "Code review má být učitelné"
+title: "Review bez přepisování"
 ---
 
 <template #title>
@@ -605,7 +574,12 @@ Review bez přepisování.
 </template>
 
 ```text
-Zkontroluj tento kód začátečníka.
+Zkontroluj tento kód začátečníka:
+
+numbers = [1, 2, 3]
+for i in range(len(numbers)):
+print(numbers[i])
+
 Vrať pouze:
 - chybu, která brání spuštění,
 - jedno možné zjednodušení,
@@ -614,167 +588,122 @@ Nepřepisuj celý kód.
 ```
 
 ---
-layout: one-idea
+layout: code
 section: Praxe
-current: Projekt
+current: ToDo CLI
 breadcrumb:
   - "AI bez magie"
   - Praxe
-  - Projekt
-visualVariant: diagram
-title: "Začni projektem v malém"
+  - ToDo CLI
+title: "Projekt potřebuje jasný start"
 ---
 
 <template #title>
-Začni projektem v malém.
+Projekt potřebuje jasný start.
 </template>
 
-<template #visual>
-<div class="flow">
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">ToDo CLI</div>
-    <div class="flow-label">MVP</div>
-    <div class="flow-sub">nejmenší použitelná verze</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Rozsah</div>
-    <div class="flow-label">Funkce</div>
-    <div class="flow-sub">přidat · vypsat · dokončit</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Data</div>
-    <div class="flow-label">Struktura</div>
-    <div class="flow-sub">seznam slovníků</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">Start</div>
-    <div class="flow-label">První krok</div>
-    <div class="flow-sub">jedna funkce + jeden test</div>
-  </div>
-</div>
-</template>
+```text
+Pomoz mi rozjet ToDo CLI projekt v Pythonu.
+Jsem začátečník.
+Chci umět přidat úkol, vypsat úkoly a označit úkol jako hotový.
+Použij jeden soubor a seznam slovníků.
+Nejdřív napiš nejmenší funkční verzi a pak navrhni další krok.
+```
 
 ---
-layout: pipeline
+layout: live-demo
 section: Spolupráce
-current: Iterace
+current: Live demo
 breadcrumb:
   - "AI bez magie"
   - Spolupráce
-  - Iterace
-mode: snake
-columns: 2
-steps:
-  - "1 · Prompt"
-  - "2 · Výstup"
-  - "3 · Kontrola"
-  - "4 · Upřesnění"
-active: 2
-title: "První odpověď je návrh"
+  - Live demo
+kicker: "Živá ukázka"
+title: "První odpověď je jen start"
 ---
 
 <template #title>
-První odpověď je návrh.
+První odpověď je jen start.
 </template>
 
-<template #note>
-„Zjednoduš.“ · „Přidej test.“ · „Rozděl kód do funkcí.“
+<template #subtitle>
+Navazující prompty:<br>
+„Zjednoduš vysvětlení.“<br>
+„Přidej test.“<br>
+„Rozděl kód do funkcí.“
 </template>
 
 ---
-layout: one-idea
+layout: code
 section: Spolupráce
-current: Kontextové okno
+current: Shrnutí kontextu
 breadcrumb:
   - "AI bez magie"
   - Spolupráce
-  - Kontextové okno
-visualVariant: warning
-title: "AI nevidí nekonečnou historii"
+  - Shrnutí kontextu
+title: "Když je konverzace dlouhá, shrň ji"
 ---
 
 <template #title>
-AI nevidí nekonečnou historii.
+Když je konverzace dlouhá, shrň ji.
 </template>
 
-<template #visual>
-<div class="warning-grid">
-  <div class="warning-panel" v-click>
-    <div class="viz-kicker">Dlouhá konverzace</div>
-    <div class="viz-label">Starý kontext slábne</div>
-    <div class="viz-sub">instrukce se mohou ztratit</div>
-  </div>
-  <div class="not-equal">→</div>
-  <div class="warning-panel" v-click>
-    <div class="viz-kicker">Nový začátek</div>
-    <div class="viz-label">Shrň zadání</div>
-    <div class="viz-sub">cíl · stav · omezení · další krok</div>
-  </div>
-</div>
-</template>
+```text
+Shrň dosavadní konverzaci:
+- cíl,
+- stav,
+- omezení,
+- další krok.
+```
 
 ---
-layout: one-idea
+layout: code
 section: Bezpečnost
-current: Chyby
+current: Chybná odpověď
 breadcrumb:
   - "AI bez magie"
   - Bezpečnost
-  - Chyby
-visualVariant: warning
-title: "Tři chyby kazí výsledek"
+  - Chybná odpověď
+title: "AI může sebevědomě vymýšlet"
 ---
 
 <template #title>
-Tři chyby kazí výsledek.
+AI může sebevědomě vymýšlet.
 </template>
 
-<template #visual>
-<div class="flow">
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">01</div>
-    <div class="flow-label">Vágní zadání</div>
-    <div class="flow-sub">AI musí domýšlet cíl</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">02</div>
-    <div class="flow-label">Obří úkol</div>
-    <div class="flow-sub">výsledek zůstane povrchní</div>
-  </div>
-  <div class="flow-step" v-click>
-    <div class="flow-kicker">03</div>
-    <div class="flow-label">Slepá důvěra</div>
-    <div class="flow-sub">přesvědčivé neznamená správné</div>
-  </div>
-</div>
-</template>
+```text
+Příklad špatné odpovědi:
+
+Použij `list.average()` pro výpočet průměru známek.
+
+Problém:
+v Pythonu žádná metoda `list.average()`
+neexistuje.
+```
 
 ---
-layout: pipeline
+layout: code
 section: Bezpečnost
 current: Ověření
 breadcrumb:
   - "AI bez magie"
   - Bezpečnost
   - Ověření
-mode: snake
-columns: 2
-steps:
-  - "1 · Spusť kód"
-  - "2 · Čti chyby"
-  - "3 · Ověř dokumentaci"
-  - "4 · Zkontroluj výsledek"
-active: 3
-title: "AI není autorita"
+title: "Ověřuj na konkrétním cyklu"
 ---
 
 <template #title>
-AI není autorita.
+Ověřuj na konkrétním cyklu.
 </template>
 
-<template #note>
-Sebevědomá odpověď může obsahovat nefunkční kód i neexistující funkce.
-</template>
+```text
+1. AI vygeneruje kód
+2. spustíš ho
+3. objeví se `IndentationError`
+4. pošleš chybu zpět AI
+5. AI opraví odsazení
+6. znovu spustíš a ověříš výsledek
+```
 
 ---
 layout: one-idea
@@ -799,23 +728,93 @@ Pět otázek před odesláním.
     <div class="flow-label">Kdo odpovídá?</div>
   </div>
   <div class="flow-step">
-    <div class="flow-kicker">Cíl</div>
+    <div class="flow-kicker">Úkol</div>
     <div class="flow-label">Co přesně chci?</div>
   </div>
   <div class="flow-step">
-    <div class="flow-kicker">Publikum</div>
-    <div class="flow-label">Pro koho?</div>
+    <div class="flow-kicker">Kontext</div>
+    <div class="flow-label">Co už víme?</div>
   </div>
   <div class="flow-step">
-    <div class="flow-kicker">Výstup</div>
-    <div class="flow-label">V jakém formátu?</div>
+    <div class="flow-kicker">Formát</div>
+    <div class="flow-label">Jak má výstup vypadat?</div>
   </div>
   <div class="flow-step">
-    <div class="flow-kicker">Mantinely</div>
-    <div class="flow-label">Jaká omezení?</div>
+    <div class="flow-kicker">Omezení</div>
+    <div class="flow-label">Jaké mantinely platí?</div>
   </div>
 </div>
 </template>
+
+---
+layout: code
+section: Shrnutí
+current: Copy prompt 1
+breadcrumb:
+  - "AI bez magie"
+  - Shrnutí
+  - Copy prompt 1
+title: "Prompt ke kopírování: vysvětlení"
+---
+
+<template #title>
+Prompt ke kopírování: vysvětlení.
+</template>
+
+```text
+Jsi trpělivý lektor Pythonu.
+Úplnému začátečníkovi vysvětli `for` cyklus.
+Student zná `print()` a proměnné.
+Použij krátký příklad v Pythonu a vysvětlení krok po kroku.
+Na konci přidej jedno krátké cvičení bez řešení.
+```
+
+---
+layout: code
+section: Shrnutí
+current: Copy prompt 2
+breadcrumb:
+  - "AI bez magie"
+  - Shrnutí
+  - Copy prompt 2
+title: "Prompt ke kopírování: debugging"
+---
+
+<template #title>
+Prompt ke kopírování: debugging.
+</template>
+
+```text
+Tento kód má vypsat čísla 0 až 4, ale padá:
+
+for i in range(5)
+    print(i)
+
+Najdi chybu, vysvětli ji jednoduše
+a ukaž nejmenší možnou opravu.
+```
+
+---
+layout: code
+section: Shrnutí
+current: Copy prompt 3
+breadcrumb:
+  - "AI bez magie"
+  - Shrnutí
+  - Copy prompt 3
+title: "Prompt ke kopírování: projekt"
+---
+
+<template #title>
+Prompt ke kopírování: projekt.
+</template>
+
+```text
+Pomoz mi napsat malý ToDo CLI projekt v Pythonu pro začátečníka.
+Chci funkce přidat úkol, vypsat úkoly a dokončit úkol.
+Použij jeden soubor, seznam slovníků a krátký čitelný kód.
+Nejdřív ukaž plán, potom první verzi a nakonec jeden test.
+```
 
 ---
 layout: statement
@@ -825,14 +824,14 @@ breadcrumb:
   - "AI bez magie"
   - Shrnutí
   - Hlavní myšlenka
-title: "Dobré promptování je dobré zadávání problému"
+title: "Čím konkrétnější kontext, tím použitelnější výstup"
 ---
 
 <template #title>
-Dobré promptování<br>
-= dobré zadávání problému.
+Čím konkrétnější kontext,<br>
+tím použitelnější výstup.
 </template>
 
 <template #subtitle>
-Člověk → prompt → AI → kontrola
+AI odpovídá podle zadání. Ty řídíš kvalitu vstupu.
 </template>
