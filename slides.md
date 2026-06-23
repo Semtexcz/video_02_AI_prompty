@@ -803,10 +803,6 @@ Výstup: { "jmeno": "Petra", "vek": 31, "kurz": "Datová analýza" }
 Vstup: Tomáš, 19 let, JavaScript
 Výstup:</code></pre>
 
-<template #note>
-Few-shot není jen pro styl textu. Ukázka vstupu a výstupu pomáhá držet názvy polí, datové typy i přesný formát strukturovaných dat.
-</template>
-
 ---
 layout: code
 section: Praxe
