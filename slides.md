@@ -792,7 +792,8 @@ title: "Příkladem vynutíš strukturu"
 Příkladem vynutíš strukturu.
 </template>
 
-<pre style="font-size: 18px; line-height: 1.25"><code>Převeď údaje do stejného JSON formátu.
+```text
+Převeď údaje do stejného JSON formátu.
 
 Vstup: Jan, 25 let, Python
 Výstup: { "jmeno": "Jan", "vek": 25, "kurz": "Python" }
@@ -801,7 +802,8 @@ Vstup: Petra, 31 let, Datová analýza
 Výstup: { "jmeno": "Petra", "vek": 31, "kurz": "Datová analýza" }
 
 Vstup: Tomáš, 19 let, JavaScript
-Výstup:</code></pre>
+Výstup:
+```
 
 ---
 layout: code
